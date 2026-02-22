@@ -1,0 +1,126 @@
+Créer un site web professionnel pour une entreprise appelée CLEMAN AUTO.
+
+LANGUE :
+- Tout le site doit être en français clair, simple et professionnel.
+- Le contenu doit être facile à comprendre pour les clients.
+
+STYLE GÉNÉRAL :
+- Design moderne, professionnel et légèrement sombre (style dark / cool).
+- Ambiance automobile premium.
+- Interface claire, rapide et facile à modifier.
+- Site entièrement éditable dans Webflow.
+
+==================================================
+IDENTITÉ DE L’ENTREPRISE
+==================================================
+
+Nom de l’entreprise :
+CLEMAN AUTO
+
+Activité :
+Vente de pièces automobiles
+
+Adresse principale :
+Carrefour de Saint Hilaire, Franceville, Gabon
+
+Agence / Branche :
+Lastourville, en face Complexe Babala
+
+Téléphones :
+077166081  
+077806188  
+066232888  
+062157478
+
+==================================================
+STRUCTURE DU SITE
+==================================================
+
+1. HEADER / HAUT DE PAGE
+- Espace visible pour ajouter le LOGO de l’entreprise.
+- Menu clair avec liens :
+  - Accueil
+  - Produits
+  - Boutique
+  - Galerie
+  - À propos
+  - Contact
+
+2. SECTION HERO (PAGE D’ACCUEIL)
+- Grand titre professionnel :
+  "Votre spécialiste en pièces automobiles à Franceville et Lastourville"
+- Sous-titre moderne.
+- Bouton principal :
+  "Commander maintenant"
+- Arrière-plan sombre avec image automobile moderne.
+
+3. SECTION PRÉSENTATION
+- Présentation courte de CLEMAN AUTO.
+- Texte professionnel expliquant :
+  - qualité des pièces
+  - service client
+  - disponibilité rapide
+  - confiance et expertise.
+
+4. GALERIE MÉDIA
+- Section permettant d’ajouter facilement :
+  - Photos des pièces automobiles
+  - Vidéos de produits ou démonstrations
+- Galerie moderne et propre.
+
+5. SECTION PRODUITS / BOUTIQUE (E-COMMERCE SIMPLE)
+Créer une zone où l’on peut afficher des produits avec :
+
+- Image produit
+- Nom
+- Description
+- Prix
+- Bouton : "Commander"
+
+IMPORTANT :
+Quand un client clique pour commander :
+- Le formulaire de commande doit envoyer automatiquement la demande à une adresse Gmail (commande par email).
+- Inclure :
+  - Nom client
+  - Téléphone
+  - Produit choisi
+  - Quantité
+  - Message
+
+6. SECTION AVANTAGES
+Ajouter une section moderne avec icônes :
+
+- Pièces de qualité
+- Service rapide
+- Prix compétitifs
+- Conseils professionnels
+
+7. SECTION CONTACT
+Afficher clairement :
+
+- Adresses des deux points de vente
+- Numéros de téléphone
+- Formulaire de contact
+- Carte localisation si possible
+
+8. FOOTER
+- Logo
+- Coordonnées
+- Réseaux sociaux (placeholders)
+- Texte copyright professionnel.
+
+==================================================
+FONCTIONNALITÉS IMPORTANTES
+==================================================
+
+- Design responsive (mobile et ordinateur).
+- Style sombre élégant avec accents modernes.
+- Animations douces et professionnelles.
+- Chargement rapide.
+- Structure facile à modifier dans Webflow.
+
+==================================================
+OBJECTIF FINAL
+==================================================
+
+Le site doit donner une image professionnelle, moderne et fiable de CLEMAN AUTO, attirer des clients, montrer les produits automobiles clairement et permettre aux clients de commander facilement via email.

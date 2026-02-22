@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Racing+Sans+One&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Dark Automotive Theme */
+  --background: 220 15% 10%;
+  --foreground: 210 20% 98%;
+
+  /* Metallic Silver / Blueish Grey */
+  --card: 220 15% 14%;
+  --card-foreground: 210 20% 98%;
+
+  --popover: 220 15% 14%;
+  --popover-foreground: 210 20% 98%;
+
+  /* Primary Action - Vibrant Red for Automotive/Sporty feel */
+  --primary: 350 80% 55%;
+  --primary-foreground: 0 0% 100%;
+
+  /* Secondary - Metallic Silver */
+  --secondary: 215 15% 25%;
+  --secondary-foreground: 210 20% 98%;
+
+  --muted: 215 15% 20%;
+  --muted-foreground: 215 20% 65%;
+
+  --accent: 350 80% 55%;
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 210 20% 98%;
+
+  --border: 215 15% 25%;
+  --input: 215 15% 25%;
+  --ring: 350 80% 55%;
+
+  --radius: 0.5rem;
+
+  --font-sans: 'Exo 2', sans-serif;
+  --font-display: 'Racing Sans One', cursive;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply tracking-wide;
+  }
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-400;
+}
+
+.text-gradient-primary {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-red-400 to-primary;
+}
